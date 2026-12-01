@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>Central de Impressão de Provas CEEJA</title>
+
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background: #f4f6f8;
+        text-align: center;
+        padding: 40px;
+    }
+
+    h1 {
+        margin-bottom: 30px;
+    }
+
+    .container {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        gap: 20px;
+        max-width: 800px;
+        margin: auto;
+    }
+
+    button {
+        padding: 20px;
+        font-size: 16px;
+        border: none;
+        border-radius: 12px;
+        background: #2d89ef;
+        color: white;
+        cursor: pointer;
+        transition: 0.2s;
+    }
+
+    button:hover {
+        background: #1b5fbd;
+        transform: scale(1.05);
+    }
+</style>
+
+</head>
+<body>
+
+<h1>
+    🖨️ Central de Impressão de Provas
+</h1>
+
+<h2>
+    Validação Ensino Médio
+</h2>
+
+<div class="container">
+    <button onclick="imprimir('portugues.pdf')">📚 Português</button>
+    <button onclick="imprimir('ingles.pdf')">🌎 Inglês</button>
+    <button onclick="imprimir('artes.pdf')">🎨 Artes</button>
+    <button onclick="imprimir('ed fisica.pdf')">🏃 Ed. Física</button>
+    <button onclick="imprimir('Matemática.pdf')">📐 Matemática</button>
+    <button onclick="imprimir('historia.pdf')">🏛️ História</button>
+    <button onclick="imprimir('geografia.pdf')">🌍 Geografia</button>
+    <button onclick="imprimir('filosofia.pdf')">🤔 Filosofia</button>
+    <button onclick="imprimir('sociologia.pdf')">👥 Sociologia</button>
+    <button onclick="imprimir('quimica.pdf')">⚗️ Química</button>
+    <button onclick="imprimir('fisica.pdf')">🔬 Física</button>
+    <button onclick="imprimir('biologia.pdf')">🧬 Biologia</button>
+    <button onclick="imprimir('redação.pdf')">✍️ Redação</button>
+    <button onclick="imprimir('todas.pdf')">📄 Provão Completo</button>
+    <button onclick="imprimir('gabaritoem.pdf')">⚡ Gabarito</button>    
+</div>
+<h2 style="margin-top: 50px; color: #2c3e50;">
+ Validação Ensino Fundamental
+</h2>
+
+<div class="container">
+
+    <button class="portugues" onclick="imprimir('fund_port.pdf')">
+        📚 Português
+    </button>
+
+    <button class="matematica" onclick="imprimir('fund_mat.pdf')">
+        📐 Matemática
+    </button>
+
+    <button class="historia" onclick="imprimir('fund_hist.pdf')">
+        🏛️ História
+    </button>
+
+    <button class="geografia" onclick="imprimir('fund_geo.pdf')">
+        🌍 Geografia
+    </button>
+
+    <button class="ciencias" onclick="imprimir('fund_cien.pdf')">
+        🔬 Ciências
+    </button>
+
+    <button class="ingles" onclick="imprimir('fund_ing.pdf')">
+        🌎 Inglês
+    </button>
+
+    <button class="redação" onclick="imprimir('fund_red.pdf')">
+        📝 Redação
+    </button>
+
+    <button class="artes" onclick="imprimir('fund_art.pdf')">
+        🎨 Artes
+    </button>
+
+    <button class="educação física" onclick="imprimir('fund_edf.pdf')">
+        🏃 Educação Física
+    </button>
+
+    <button class="ensino religioso" onclick="imprimir('fund_ensr.pdf')">
+        👤 Ensino Religioso
+    </button>
+
+    <button class="provão completo" onclick="imprimir('fund_valid.pdf')">
+        📝 Provão Completo
+    </button>
+
+    <button class="gabarito" onclick="imprimir('fund_gab.pdf')">
+        ✅ Gabarito
+    </button>
+
+</div>
+<script>
+function imprimir(arquivo) {
+    let win = window.open(arquivo, '_blank');
+
+    win.onload = function() {
+        setTimeout(() => {
+            win.print();
+        }, 500);
+    };
+}
+</script>
+
+</body>
+</html>
